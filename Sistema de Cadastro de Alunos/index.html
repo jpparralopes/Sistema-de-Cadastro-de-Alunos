@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container">
+        <!-- CABEÇALHO -->
+        <header class="cabecalho">
+            <h1>Sistema de Cadastro de Alunos</h1>
+        </header>
+        <!-- CONTEÚDO -->
+        <div class="conteudo">
+            <!-- COLUNA ESQUERDA -->
+            <div class="painel-esquerda">
+                <!-- CADASTRO -->
+                <section class="card">
+                    <h2>Cadastrar Aluno</h2>
+                    <div class="grupo-input">
+                        <input type="text" id="nome" placeholder="Nome">
+                        <input type="number" id="idade" placeholder="Idade">
+                        <input type="text" id="curso" placeholder="Curso">
+                        <input type="number" id="nota" placeholder="Nota">
+                    </div>
+                    <div class="grupo-botoes">
+                        <button onclick="cadastrar()">Cadastrar</button>
+                    </div>
+                </section>
+                <!-- EDIÇÃO -->
+                <section class="card">
+                    <h2>Editar Aluno</h2>
+                    <div id="modo-edicao"></div>
+                    <div class="grupo-input">
+                        <input
+                            type="text"
+                            id="id-alt"
+                            placeholder="ID">
+                        <input
+                            type="text"
+                            id="nome-alt"
+                            placeholder="Novo nome">
+                        <input
+                            type="number"
+                            id="idade-alt"
+                            placeholder="Nova idade">
+                        <input
+                            type="text"
+                            id="curso-alt"
+                            placeholder="Novo curso">
+                        <input
+                            type="number"
+                            id="nota-alt"
+                            placeholder="Nova nota">
+                    </div>
+                    <div class="grupo-botoes">
+                        <button onclick="editar()">
+                            Salvar Alterações
+                        </button>
+                        <button onclick="cancelarEdicao()">
+                            Cancelar
+                        </button>
+                    </div>
+                </section>
+            </div>
+            <!-- COLUNA DIREITA -->
+            <div class="painel-direita">
+                <!-- BUSCA -->
+                <section class="card">
+                    <h2>Buscar Aluno</h2>
+                    <div class="grupo-input-busca">
+                        <input
+                            type="text"
+                            id="busca"
+                            placeholder="Digite o ID do aluno">
+                        <button onclick="buscar()">
+                            Buscar
+                        </button>
+                    </div>
+                    <div id="area-busca"></div>
+                </section>
+                    <section class="card">
+                        <div class="topo-lista">
+                            <h2>Lista de Alunos</h2>
+                            <div id="contador-alunos"></div>
+                        </div>
+                        <div id="area-lista"></div>
+                    <div id="botoes-ordenacao"></div>
+                    <div id="area-lista"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

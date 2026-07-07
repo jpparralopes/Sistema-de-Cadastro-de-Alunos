@@ -1,0 +1,213 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1B1B1B;
+    color: white;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:30px;
+    color:white;
+}
+
+/* Container */
+
+.container {
+    width: 90%;
+    max-width: 1400px;
+    margin: 40px auto;
+}
+
+.conteudo {
+    display: flex;
+    gap: 30px;
+}
+
+/* Painéis */
+
+.painel-esquerda {
+    flex: 1;
+}
+
+.painel-direita {
+    flex: 2;
+}
+
+/* Cards */
+
+.card {
+    background-color: #242424;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .25);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #4DA3FF;
+}
+
+/* Card do Aluno */
+
+.card-aluno {
+    background-color: #2F2F2F;
+    border: 1px solid #444;
+    border-radius: 15px;
+    padding: 20px 24px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .20);
+    transition: .3s;
+}
+
+.card-aluno:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(59, 130, 246, .25);
+}
+
+.card-aluno h3 {
+    color:azure;
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.card-aluno p {
+    margin-bottom: 6px;
+}
+
+.card-aluno h4{
+    color: rgb(18, 130, 241);
+    margin-bottom: 6px;
+}
+
+.card-aluno small {
+    color:#A0A0A0;
+    font-size: 13px;
+    display: block;
+    margin-top: 12px;
+}
+
+/* Informações do aluno */
+
+.info-aluno{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin:12px 0;
+    color:#D0D0D0;
+    font-size:15px;
+}
+
+/* Inputs */
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 14px 15px;
+    background-color: #2F2F2F;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3B82F6;
+    box-shadow: 0 0 10px rgba(59, 130, 246, .4);
+}
+
+input::placeholder {
+    color: #9E9E9E;
+}
+
+/* Botões Gerais */
+
+button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+/* Botões do Card */
+
+.botoes-aluno {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.botoes-aluno button{
+    flex:1;
+    padding:10px;
+    font-size:15px;
+}
+
+/* Botão Editar */
+
+.btn-editar {
+    background-color: #2563EB;
+}
+
+.btn-editar:hover {
+    background-color: #1D4ED8;
+}
+
+#modo-edicao{
+    color:cornflowerblue;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+/* Botão Remover */
+
+.btn-remover {
+    background-color: #E53935;
+}
+
+.btn-remover:hover {
+    background-color: #C62828;
+}
+/* Contador */
+
+#contador-alunos{
+    color:#B5B5B5;
+    font-size:14px;
+    margin-bottom:18px;
+}
+
+#botoes-ordenacao{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
